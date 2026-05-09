@@ -1,0 +1,27 @@
+# === ИНФОРМАЦИЯ О ПЛАГИНЕ ===
+name: TerritoryClaim
+version: 1.0
+description: Система захвата территорий для Minecraft сервера
+authors:
+  - Beibarys
+
+# === ГЛАВНЫЙ КЛАСС ===
+main: com.beibarys.territoryclaim.TerritoryClaimPlugin
+
+# === ПОДДЕРЖИВАЕМЫЕ ВЕРСИИ ===
+api-version: 1.21
+
+# === КОМАНДЫ ===
+commands:
+  claim:
+    description: "Захватить чанк, в котором ты сейчас стоишь"
+    usage: "/claim"
+
+  unclaim:
+    description: "Освободить свой чанк"
+    usage: "/unclaim"
+
+  claiminfo:
+    description: "Показать информацию о чанке (чей он)"
+    usage: "/claiminfo"
+    aliases: ["info"]
